@@ -1,5 +1,5 @@
 @host = http://localhost:5000
-@taskId = 6b1d12f25c25e0aacc97e8f5
+@taskId = YOUR_TASK_ID_HERE
 
 
 ### Get all tasks
